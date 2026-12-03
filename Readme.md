@@ -1,7 +1,7 @@
 # T-FACTORY
 ### Gaming & Digital Lab
 
-![T-Factory Logo](./logo.png)
+![T-Factory Logo](./T-factory%202/assets/t-factory-mark.svg)
 
 **Maintain. Modify. Create.**
 
